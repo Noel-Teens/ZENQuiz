@@ -104,3 +104,9 @@ Output folder:
 -   SQLite / sql.js
 -   React
 -   Vite
+
+------------------------------------------------------------------------
+
+## Topics
+
+Electron • React • Node.js • Socket.IO • Offline LAN Quiz • Desktop App • Real-Time WebSocket
