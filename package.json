@@ -59,6 +59,7 @@
     ],
     "npmRebuild": false,
     "win": {
+      "icon": "electron/icon.ico",
       "target": [
         {
           "target": "dir",
