@@ -1,0 +1,89 @@
+{
+  "name": "zenquiz",
+  "version": "1.0.0",
+  "description": "ZENQuiz is a real-time offline LAN-based quiz platform that lets hosts run live competitions seamlessly without internet connectivity.",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "dev:host": "cd host-ui && npx vite --host",
+    "dev:client": "cd client && npx vite --host",
+    "electron": "electron .",
+    "build:client": "cd client && npm run build",
+    "build:host": "cd host-ui && npm run build",
+    "build:all": "npm run build:client && npm run build:host",
+    "build": "npm run build:all && electron-builder",
+    "build:exe": "npm run build:all && electron-builder --win"
+  },
+  "keywords": [
+    "quiz",
+    "lan",
+    "electron",
+    "realtime"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "sql.js": "^1.14.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "electron": "^40.6.0",
+    "electron-builder": "^25.1.8",
+    "electron-rebuild": "^3.2.9"
+  },
+  "build": {
+    "appId": "com.zenquiz.host",
+    "productName": "ZENQuiz",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "server/**/*",
+      "shared/**/*",
+      "client/dist/**/*",
+      "host-ui/dist/**/*",
+      "node_modules/**/*",
+      "!node_modules/.cache",
+      "!**/node_modules/electron/**",
+      "!**/node_modules/electron-builder/**",
+      "!**/node_modules/electron-rebuild/**",
+      "!client/src/**",
+      "!client/node_modules/**",
+      "!host-ui/src/**",
+      "!host-ui/node_modules/**"
+    ],
+    "npmRebuild": false,
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ZENQuiz",
+      "installerIcon": "electron/icon.ico",
+      "uninstallerIcon": "electron/icon.ico",
+      "installerHeaderIcon": "electron/icon.ico"
+    },
+    "asar": false
+  }
+}

@@ -1,0 +1,102 @@
+# =========================
+# Node Modules
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+
+# =========================
+# Build Outputs
+# =========================
+
+# Electron build output
+release/
+dist/
+build/
+
+# Vite build outputs
+client/dist/
+host-ui/dist/
+
+# Temporary folders
+.tmp/
+temp/
+
+# =========================
+# SQLite / Local Database
+# =========================
+
+# If you switch from sql.js to sqlite file later
+*.sqlite
+*.sqlite3
+*.db
+
+# Runtime DB storage (if you create one later)
+server/db/data/
+
+# =========================
+# Electron Builder
+# =========================
+*.blockmap
+*.exe
+*.dmg
+*.AppImage
+*.snap
+
+# =========================
+# Cache Folders
+# =========================
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache
+
+# =========================
+# IDE / Editor
+# =========================
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+
+# =========================
+# Optional: Ignore icon build artifacts
+# =========================
+*.ico~
+*.icns~
+
+# =========================
+# Optional: Ignore PRD file
+# =========================
+ZENQuiz_PRD.md
